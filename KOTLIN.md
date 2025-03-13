@@ -1,5 +1,5 @@
 # Kotlin
-**Autores:** [Nombre del Autor]
+**Autores:** [Luis del Toro Castillo]
 
 ## Historia del Lenguaje Kotlin 📜 🚀
 
