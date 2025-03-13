@@ -1,17 +1,17 @@
-# #Java
+# Java
 **Autores:** Luis del Toro, Victor Català, Mar...  
 
 ---
 
-## ## Historia del Lenguaje Java 💻 🚀 
-### *Orígenes ⌚ 🦖 
+##  Historia del Lenguaje Java 💻 🚀 
+### Orígenes ⌚ 🦖 
 - Este lenguaje fue creado bajo el nombre de OAK en 1991 por James Gosling junto a su equipo en la empresa Sun Microsystems
 - Inicialmente fue concebido para ser usado en dispositivos electrónicos y electrodomésticos.
 - No fue hasta 1995 que se comercializó y publicó, eso si, bajo el nombre de JAVA, pues OAK ya constaba como marca registrada
 - El origen del nombre es desconocido, y existen diversas teorias que apuntan a que es un acrónimo a partir de las iniciales de sus creadores.
 - Entre sus innovaciones, cabe destacar la implementación de la Máquina Virtual de Java, la cual era capaz de ejecutar código en cualquier S.O sin modificarlo, lo cual facilitaba su portabilidad, destacándose así de los demás lenguajes.
 
-### * Evolución 🛠️ 🔛 
+###  Evolución 🛠️ 🔛 
 - Actualmente contamos con 7 versiones del lenguaje, las cuales han ido evolucionando hasta la actual, **Java 21 (Long Term Support-LTS en adelante)**, la cual ofrece nueva sintaxis y mejoras de eficiencia
 - A nivel histórico, y ordenadas de menos reciente a más reciente, tenemos:
 1. Java 1.0,** la primera versión oficial. (1995). 
