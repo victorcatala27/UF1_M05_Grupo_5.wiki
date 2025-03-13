@@ -1,4 +1,4 @@
-# Kotlin
+## Kotlin
 **Autor:** [Luis del Toro Castillo]
 
 ## Historia del Lenguaje Kotlin 📜 🚀
@@ -78,15 +78,11 @@ Kotlin tiene un **tipado estático y fuerte**, lo que significa que el tipo de u
 
 Para desarrollar en Kotlin, existen varios entornos de desarrollo integrados (IDE) que ofrecen soporte avanzado para el lenguaje:
 
-## Entorno de Desarrollo (IDE) 🖥️🛠️
-
-Para desarrollar en Kotlin, existen varios entornos de desarrollo integrados (IDE) que ofrecen soporte avanzado para el lenguaje:
-
 - **IntelliJ IDEA** 🏆  
   - Desarrollado por **JetBrains**, la misma empresa detrás de Kotlin.  
   - Ofrece el mejor soporte para el lenguaje, con herramientas avanzadas de depuración, refactorización y autocompletado.  
   - Disponible en versiones **Community** (gratuita) y **Ultimate** (de pago, con más herramientas para desarrollo empresarial).  
-   [Descargar IntelliJ IDEA](https://www.jetbrains.com/idea/)
+  [Descargar IntelliJ IDEA](https://www.jetbrains.com/idea/)
 
 - **Visual Studio Code** ⚡  
   - Con la extensión de **Kotlin Language** se puede escribir y ejecutar código Kotlin de manera sencilla.  
@@ -94,9 +90,8 @@ Para desarrollar en Kotlin, existen varios entornos de desarrollo integrados (ID
   [Descargar Visual Studio Code](https://code.visualstudio.com/)  
   [Kotlin Extension for VS Code](https://marketplace.visualstudio.com/items?itemName=mathiasfrohlich.Kotlin)
 
-
+---
 
 Kotlin sigue consolidándose como un lenguaje moderno y eficiente, con un futuro prometedor en múltiples áreas del desarrollo de software.
 
-Enlace a la [**Documentación oficial de Kotlin**](https://kotlinlang.org/docs/home.html)
-
+Enlace a la [**Documentación oficial de Kotlin**](https://kotlinlang.org/docs/home.html)  
