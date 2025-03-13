@@ -84,3 +84,31 @@ JavaScript tiene un **tipado dinámico y débil**, lo que significa que el tipo 
    JavaScript intenta convertir tipos automáticamente en ciertas operaciones (`"5" + 2 → "52"`).
 - **Conversión explícita:**  
    Se pueden usar funciones como `parseInt()`, `parseFloat()`, `String()`, `Number()` para convertir valores manualmente.
+
+---
+
+## Entorno de Desarrollo (IDE) 🖥️🛠️
+
+Para desarrollar en JavaScript, existen varios entornos de desarrollo integrados (IDE) que ofrecen soporte avanzado para el lenguaje:
+
+- **Visual Studio Code** ⚡  
+  - Un editor ligero y rápido que se ha convertido en uno de los más populares para desarrollo en JavaScript.  
+  - Ofrece una amplia variedad de extensiones, soporte de depuración, y autocompletado inteligente.  
+   [Descargar Visual Studio Code](https://code.visualstudio.com/)   
+   [Extensiones de JavaScript para VS Code](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-typescript-next)
+
+- **WebStorm** 🏆  
+  - Desarrollado por **JetBrains**, es un IDE especializado en JavaScript y tecnologías web.  
+  - Ofrece soporte avanzado para frameworks populares como React, Angular, y Vue.js. Además, cuenta con herramientas de refactorización, depuración y pruebas.  
+   [Descargar WebStorm](https://www.jetbrains.com/webstorm/)
+
+- **Sublime Text** ✨  
+  - Un editor de texto liviano y extremadamente rápido que, con los complementos adecuados, se puede convertir en un entorno potente para el desarrollo de JavaScript.  
+  - Ideal para quienes prefieren un editor rápido sin tantas características avanzadas, pero con una experiencia fluida y personalizable.  
+   [Descargar Sublime Text](https://www.sublimetext.com/)
+
+- **Atom** 🔥  
+  - Un editor de código de código abierto desarrollado por GitHub, altamente personalizable con una enorme cantidad de paquetes y extensiones disponibles.  
+  - Ideal para desarrolladores que buscan flexibilidad y personalización en su entorno de desarrollo.  
+   [Descargar Atom](https://atom.io/)
+
