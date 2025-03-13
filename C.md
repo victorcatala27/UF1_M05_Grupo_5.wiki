@@ -69,12 +69,12 @@ Para desarrollar en C++, existen varios entornos de desarrollo integrados (IDE) 
 [Descargar Visual Studio Code](https://code.visualstudio.com/)
 [C//C++ Extension for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
 
-* **CLion:**
+* **CLion**
   -  Un IDE multiplataforma de JetBrains, conocido por su inteligencia y soporte para C++.
   -  Ofrece características avanzadas de análisis de código y refactorización.
 [Descargar CLion](https://www.jetbrains.com/es-es/clion/download/#section=windows)
 
-* **Dev-C++:**
+* **Dev-C++**
   -  Un IDE gratuito y de código abierto para C/C++.
   -  Es un entorno de desarrollo integrado (IDE) y editor de código para el lenguaje de programación C/C++.
 [Descargar Dev-C++](https://sourceforge.net/projects/orwelldevcpp/)
