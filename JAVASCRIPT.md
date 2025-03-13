@@ -112,6 +112,6 @@ Para desarrollar en JavaScript, existen varios entornos de desarrollo integrados
   - Ideal para desarrolladores que buscan flexibilidad y personalización en su entorno de desarrollo.  
    [Descargar Atom](https://atom.io/)
 
-
+---
 
 Enlace a la [**Documentación oficial de ECMAScript** ](https://www.ecma-international.org/publications-and-standards/standards/ecma-262/)
