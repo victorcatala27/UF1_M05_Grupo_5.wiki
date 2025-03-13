@@ -41,7 +41,7 @@ En C++, el tipo de ejecución se caracteriza principalmente por ser un lenguaje 
 
 C++ es un lenguaje de tipado estático, lo que significa que el tipo de una variable debe declararse explícitamente antes de su uso y se verifica en tiempo de compilación.
 
-### Tipos de datos principales en C++:
+### Tipos de datos principales en C++
 
  * Enteros (`Int`, `Long`, `Short`, `Byte`): almacenan números enteros de distintos tamaños.
  * Carácter (`char`, `signed`, `unsigned`): almacena un solo carácter.
