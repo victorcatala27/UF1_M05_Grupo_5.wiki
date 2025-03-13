@@ -8,7 +8,18 @@
 - Su objetivo principal era mejorar la productividad de los desarrolladores y ofrecer una alternativa moderna a Java.
 - Se diseñó para ser completamente interoperable con Java y ejecutarse en la Máquina Virtual de Java (JVM).
 - En 2017, Google anunció Kotlin como lenguaje oficial para el desarrollo de Android, lo que impulsó su adopción masiva.
-- Desde 2019, Kotlin es el lenguaje preferido para el desarrollo de aplicaciones Android según Google.
+- Desde 2019, Kotlin es el lenguaje preferido para el desarrollo de aplicaciones Android según Google.  
+
+### Licencia de uso:
+- **Licencia**: Kotlin es un lenguaje de código abierto con la licencia **Apache 2.0**, lo que permite su uso, modificación y distribución gratuita, incluso en proyectos comerciales.
+
+### Características destacables:
+- **Interoperabilidad con Java**: Kotlin es completamente interoperable con Java, lo que facilita la migración o el uso conjunto de ambos lenguajes.
+- **Concisión y Seguridad**: Kotlin proporciona una sintaxis más concisa que Java y tiene características como la gestión de nulls, lo que reduce el riesgo de errores comunes en el código.
+- **Corutinas**: Kotlin soporta las corutinas, que permiten escribir código asincrónico de manera más sencilla y eficiente.
+- **Multiplataforma**: Con **Kotlin Multiplatform**, los desarrolladores pueden compartir código entre aplicaciones para diferentes plataformas como Android, iOS, aplicaciones web y backend.
+- **Soporte para Android**: Kotlin es el lenguaje preferido para el desarrollo de aplicaciones Android, y su soporte oficial por parte de Google ha impulsado su adopción masiva.
+
 
 ### Evolución 📈 🔄
 - Kotlin ha evolucionado con mejoras constantes en rendimiento, seguridad y concisión del código.
@@ -92,6 +103,51 @@ Para desarrollar en Kotlin, existen varios entornos de desarrollo integrados (ID
 
 ---
 
-Kotlin sigue consolidándose como un lenguaje moderno y eficiente, con un futuro prometedor en múltiples áreas del desarrollo de software.
+## Ecosistema y Herramientas 🛠️
+
+### Acerca de Kotlin
+
+- **Empresa detrás de Kotlin:**  
+  **JetBrains** es la empresa responsable, conocida por sus potentes herramientas de desarrollo (IntelliJ IDEA, PyCharm, ReSharper, etc.).
+
+- **Licencia de Uso:**  
+  Kotlin es de código abierto y se distribuye bajo la licencia **Apache 2.0**, permitiendo su uso, modificación y distribución gratuita, incluso en proyectos comerciales.
+
+- **Características Destacables:**  
+  - **Interoperabilidad con Java:** Facilita la migración y uso conjunto de ambos lenguajes.
+  - **Sintaxis Concisa y Segura:** Reduce errores comunes mediante la gestión de nulls.
+  - **Corutinas:** Permiten escribir código asincrónico de forma sencilla.
+  - **Multiplataforma:** Posibilita compartir código entre Android, iOS, web y backend.
+  - **Soporte para Android:** Es el lenguaje preferido para aplicaciones Android, respaldado oficialmente por Google.
+
+### Frameworks de Kotlin
+
+#### **Ktor** (Framework para desarrollo web)
+- **Empresa:**  
+  Desarrollado por **JetBrains**.
+- **Licencia:**  
+  Se distribuye bajo la **Licencia Apache 2.0**.
+- **Características:**  
+  - Manejo asíncrono nativo mediante corutinas.
+  - Gran flexibilidad en la configuración del servidor y cliente HTTP.
+  - Compatibilidad multiplataforma.  
+  [Documentación oficial de Ktor](https://ktor.io/docs/)
+
+#### **Exposed** (Framework para acceso a bases de datos)
+- **Empresa:**  
+  También desarrollado por **JetBrains**.
+- **Licencia:**  
+  Utiliza la **Licencia Apache 2.0**.
+- **Características:**  
+  - Proporciona un DSL expresivo para construir consultas SQL.
+  - Soporta múltiples bases de datos (PostgreSQL, MySQL, H2, etc.).
+  - Diseñado para ser ligero y eficiente.  
+  [Documentación oficial de Exposed](https://github.com/JetBrains/Exposed)
+
+---
+
+ El nombre **Kotlin** proviene de la *Isla Kotlin*, situada en el Golfo de Finlandia, cerca de San Petersburgo, Rusia. JetBrains eligió este nombre para reflejar una conexión geográfica y cultural con Europa.  
+Aunque Kotlin es relativamente joven, su adopción en el ecosistema Android ha sido tan rápida que actualmente es considerado el lenguaje preferido para el desarrollo móvil, gracias a su simplicidad, seguridad y eficiencia.
+La interoperabilidad total de Kotlin con Java permite que proyectos existentes se actualicen de forma gradual, sin necesidad de reescribir el código base, lo que facilita la transición a un lenguaje más moderno.
 
 Enlace a la [**Documentación oficial de Kotlin**](https://kotlinlang.org/docs/home.html)  
