@@ -31,7 +31,7 @@ C++ es un lenguaje multiparadigma, combinando programación orientada a objetos,
 * Programación Genérica:cuenta con templates, que permiten escribir código que puede funcionar con diferentes tipos de datos y promueve la reutilización de código y la creación de algoritmos y estructuras de datos flexibles.
 * Programación Estructurada:se centra en la organización del código en bloques lógicos, utilizando estructuras de control como bucles y condicionales, lo cual promueve la creación de código claro y legible.
 
-###     Tipo de ejecución:
+### Tipo de ejecución
 
 En C++, el tipo de ejecución se caracteriza principalmente por ser un lenguaje compilado, lo que implica un proceso específico para que el código fuente se transforme en un programa ejecutable. Este proceso de compilación y enlazado genera un archivo ejecutable que contiene código maquina (lenguaje que el procesador puede entender y ejecutar directamente). Por último, el sistema operativo carga el archivo ejecutable en la memoria y el procesador ejecuta las instrucciones del código máquina.
 
@@ -48,7 +48,7 @@ C++ es un lenguaje de tipado estático, lo que significa que el tipo de una vari
  * Booleanos (`Boolean`): representan valores true o false.
  * Caracteres (`Char`): representan un solo carácter.
 
-### Conversión de tipos en C++:
+### Conversión de tipos en C++
 
 La conversión de tipos en C++ es un aspecto fundamental del lenguaje, que permite transformar valores de un tipo de dato a otro. C++ ofrece tanto conversiones implícitas como explícitas, cada una con sus propias características y usos.
 * Conversión implícita: el compilador realiza estas conversiones automáticamente cuando es seguro hacerlo.
@@ -59,8 +59,6 @@ La conversión de tipos en C++ es un aspecto fundamental del lenguaje, que permi
 ## Entorno de Desarrollo (IDE) 🖥️🛠️
 
 Para desarrollar en C++, existen varios entornos de desarrollo integrados (IDE) que ofrecen soporte avanzado para el lenguaje:
-
-### Visual Studio:
 
 * **Visual Studio Code ⚡**
   -  Un IDE completo de Microsoft, muy popular en Windows.
