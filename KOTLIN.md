@@ -13,10 +13,18 @@
 ### Evolución 📈 🔄
 - Kotlin ha evolucionado con mejoras constantes en rendimiento, seguridad y concisión del código.
 - **Versiones destacadas:**
->   1. **Kotlin 1.0 (2016):** Primera versión estable.
->   1. **Kotlin 1.3 (2018):** Introducción de corutinas para programación asíncrona.
->   1. **Kotlin 1.5 (2021):** Mejoras en la inferencia de tipos y manejo de valores nulos.
->   1. **Kotlin 2.0 (Futuro):** Se espera una optimización aún mayor en compilación y compatibilidad con más plataformas.
+  
+  - **Kotlin 1.0 (2016):**  
+     Primera versión estable.
+  
+  - **Kotlin 1.3 (2018):**  
+     Introducción de corutinas para programación asíncrona.
+  
+  - **Kotlin 1.5 (2021):**  
+     Mejoras en la inferencia de tipos y manejo de valores nulos.
+  
+  - **Kotlin 2.0 (Futuro):**  
+     Se espera una optimización aún mayor en compilación y compatibilidad con más plataformas.
 
 - Kotlin es utilizado tanto en desarrollo móvil como en backend (**Ktor**), web (**Kotlin/JS**) y desarrollo multiplataforma (**Kotlin Multiplatform**).
 
