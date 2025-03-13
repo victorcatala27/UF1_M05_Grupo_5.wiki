@@ -1,5 +1,7 @@
 # #Java
-**Autores:** Luis del Toro, Victor Català, Mar...
+**Autores:** Luis del Toro, Victor Català, Mar...  
+
+---
 
 ## ## Historia del Lenguaje Java 💻 🚀 
 ### *Orígenes ⌚ 🦖 
@@ -27,11 +29,23 @@
 La época de 2006 a 2010 es de especial interés, pues nos encontramos ante tres acontecimientos de especial importancia en el desarrollo del lenguaje: 
 * En primer lugar, Sun Microsystems liberó Java como Open Source en 2006. Esto permitió que la comunidad pudiera participar en su evolución. 
 * En 2009, Sun Microsystems fue comprada por Oracle.
-* En 2010, Java fue adoptado por la norteamericana Google como lenguaje principal de desarrollo para Android.
+* En 2010, Java fue adoptado por la norteamericana Google como lenguaje principal de desarrollo para Android.  
+## Paradigma y Tipo de Ejecución 🖥️  
+
+---
+
+- **Paradigma:**  
+  Java es un lenguaje **orientado a objetos** con un estilo imperativo. A partir de Java 8 se incorporaron elementos de programación funcional (por ejemplo, expresiones lambda y la API Stream).
+  
+- **Tipo de ejecución:**  
+  Java es un lenguaje **compilado** a bytecode, que se ejecuta en la **Máquina Virtual de Java (JVM)**. Esto permite que el mismo programa se ejecute en diferentes plataformas sin modificaciones.
+
+---
 
 ### Visión de futuro 🔜 💭 
-- El futuro de Java está enfocado en optimizar el rendimiento, compatibilizar sus servicios con la nube y soporte para integligencia Artificial y Big Data, dos sectores tecnológicos en auge considerados clave en el desarrollo de la informática.
+- El futuro de Java está enfocado en optimizar el rendimiento, compatibilizar sus servicios con la nube y soporte para integligencia Artificial y Big Data, dos sectores tecnológicos en auge considerados clave en el desarrollo de la informática.  
 
+---
 
 ### Tipado de las variables 🎯 
 El tipado de las variables en Java es estático y fuerte; debe ser declarado previamente y no puede cambiar. Por ello, cuando definimos una variable del tipo int  numero y le asignamos un valor, este solo puede ser convertido. 
@@ -45,5 +59,27 @@ La conversión se realiza de forma implícita o explícita:
 
 * Variable int a char, con la misma equivalencia que se utiliza en el ejemplo anterior
 
-* Variable String a int: si bien esta conversión no es automática como las anteriores, se puede hacer mediante parsing (integer.parseInt() en el caso de String a int) o (String.valueOf()) en el caso de querer convertir de int a String
+* Variable String a int: si bien esta conversión no es automática como las anteriores, se puede hacer mediante parsing (integer.parseInt() en el caso de String a int) o (String.valueOf()) en el caso de querer convertir de int a String  
+
+---
+
+## Entorno de Desarrollo (IDE) 🖥️🛠️
+
+Para desarrollar en Java, se utilizan varios entornos de desarrollo integrados que facilitan la creación y el mantenimiento de aplicaciones:
+
+- **IntelliJ IDEA**  
+  - IDE popular y robusto desarrollado por **JetBrains**.
+  - Ofrece potentes herramientas de depuración, refactorización y autocompletado.
+  [Descargar IntelliJ IDEA](https://www.jetbrains.com/idea/)
+
+- **Eclipse**  
+  - IDE de código abierto ampliamente utilizado en el desarrollo Java.
+  [Descargar Eclipse](https://www.eclipse.org/downloads/)
+
+- **NetBeans**  
+  - IDE respaldado por **Oracle**, con soporte completo para Java.
+  [Descargar NetBeans](https://netbeans.apache.org/)
+  
+---
+
 
