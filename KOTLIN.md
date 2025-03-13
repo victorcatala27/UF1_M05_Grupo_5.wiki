@@ -98,5 +98,5 @@ Para desarrollar en Kotlin, existen varios entornos de desarrollo integrados (ID
 
 Kotlin sigue consolidándose como un lenguaje moderno y eficiente, con un futuro prometedor en múltiples áreas del desarrollo de software.
 
-   [**Documentación oficial de Kotlin**](https://kotlinlang.org/docs/home.html)
+Enlace a la [**Documentación oficial de Kotlin**](https://kotlinlang.org/docs/home.html)
 
