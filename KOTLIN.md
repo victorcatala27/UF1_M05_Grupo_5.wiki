@@ -147,7 +147,7 @@ Para desarrollar en Kotlin, existen varios entornos de desarrollo integrados (ID
 ---
 
  El nombre **Kotlin** proviene de la *Isla Kotlin*, situada en el Golfo de Finlandia, cerca de San Petersburgo, Rusia. JetBrains eligió este nombre para reflejar una conexión geográfica y cultural con Europa.  
-Aunque Kotlin es relativamente joven, su adopción en el ecosistema Android ha sido tan rápida que actualmente es considerado el lenguaje preferido para el desarrollo móvil, gracias a su simplicidad, seguridad y eficiencia.
+Aunque Kotlin es relativamente joven, su adopción en el ecosistema Android ha sido tan rápida que actualmente es considerado el lenguaje preferido para el desarrollo móvil, gracias a su simplicidad, seguridad y eficiencia.  
 La interoperabilidad total de Kotlin con Java permite que proyectos existentes se actualicen de forma gradual, sin necesidad de reescribir el código base, lo que facilita la transición a un lenguaje más moderno.
 
 Enlace a la [**Documentación oficial de Kotlin**](https://kotlinlang.org/docs/home.html)  
