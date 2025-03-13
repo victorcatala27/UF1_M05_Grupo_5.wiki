@@ -114,4 +114,4 @@ Para desarrollar en JavaScript, existen varios entornos de desarrollo integrados
 
 ---
 
-Enlace a la [**Documentación oficial de ECMAScript** ](https://www.ecma-international.org/publications-and-standards/standards/ecma-262/)
+Enlace a la [**Documentación oficial de ECMAScript** ](https://tc39.es/ecma262/)
