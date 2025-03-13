@@ -79,6 +79,8 @@ Para desarrollar en C++, existen varios entornos de desarrollo integrados (IDE) 
   -  Es un entorno de desarrollo integrado (IDE) y editor de código para el lenguaje de programación C/C++.
 [Descargar Dev-C++](https://sourceforge.net/projects/orwelldevcpp/)
 
+---
+
 ## Ecosistema y Herramientas 🛠️
 
 ###Acerca de C++
