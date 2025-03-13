@@ -48,7 +48,7 @@ Respecto a los paradigmas de programación:
 
 
 -**Tipo de ejecución**
-- Es imprescindible destacar que Python es un lenguaje **interpretado**, por lo cual el código se ejecuta línea por línea **sin necesidad de ser compilado **previamente. 
+- Es imprescindible destacar que Python es un lenguaje **interpretado**, por lo cual el código se ejecuta línea por línea **sin necesidad de ser compilado** previamente. 
 ---
 
 ## Curiosidad del lenguaje
