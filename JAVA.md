@@ -48,7 +48,7 @@ La época de 2006 a 2010 es de especial interés, pues nos encontramos ante tres
 ---
 
 ### Tipado de las variables 🎯 
-El tipado de las variables en Java es estático y fuerte; debe ser declarado previamente y no puede cambiar. Por ello, cuando definimos una variable del tipo int  numero y le asignamos un valor, este solo puede ser convertido. 
+El tipado de las variables en Java es **estático y fuerte**; debe ser declarado previamente y no puede cambiar. Por ello, cuando definimos una variable del tipo int  numero y le asignamos un valor, este solo puede ser convertido. 
 La conversión se realiza de forma implícita o explícita:
 - _Conversión implícita:_ cuando por ejemplo pasamos el nombre de la variable de un tipo más pequeño a uno más grande (convertir un valor int a double, pues este último permite almacenar valores más grandes). Se puede hacer con tipos compatibles como byte → short → int → long → float → double, pero siempre se debe respetar **la precisión**.
 
@@ -82,4 +82,50 @@ Para desarrollar en Java, se utilizan varios entornos de desarrollo integrados q
   
 ---
 
+## Ecosistema y Herramientas 🛠️
 
+### Acerca de Java
+- **Empresa e Institución:**  
+  Originalmente desarrollado por **Sun Microsystems**, Java es ahora mantenido y soportado por **Oracle**.
+  
+- **Licencia de Uso:**  
+  Java se distribuye bajo la **Oracle Binary Code License (BCL)**, que es gratuita para uso personal y de desarrollo, con ciertas restricciones para uso comercial.
+  
+- **Características Destacables:**  
+  - **Portabilidad:** Gracias a la JVM, el mismo código puede ejecutarse en diversas plataformas.
+  - **Seguridad y Robustez:** Fuerte control de tipos y manejo exhaustivo de excepciones.
+  - **Amplio Ecosistema:** Numerosos frameworks y bibliotecas facilitan el desarrollo de sistemas a gran escala.
+
+### Frameworks de Desarrollo Web
+
+#### **Angular**
+- **Empresa:**  
+  Desarrollado y mantenido por **Google**.
+- **Licencia:**  
+  Distribuido bajo la **licencia MIT**.
+- **Características:**  
+  Angular es un framework basado en TypeScript que ofrece una arquitectura robusta para el desarrollo de aplicaciones de una sola página (SPA), con herramientas integradas para pruebas, modularidad y gestión de dependencias.  
+  [Documentación oficial de Angular](https://angular.io/docs)
+
+#### **React**
+- **Empresa:**  
+  Creado y mantenido por **Facebook** (Meta).
+- **Licencia:**  
+  Distribuido bajo la **licencia MIT**.
+- **Características:**  
+  React es una biblioteca para construir interfaces de usuario interactivas. Su enfoque basado en componentes permite crear aplicaciones web escalables y de alto rendimiento.  
+  [Documentación oficial de React](https://reactjs.org/docs/getting-started.html)
+
+#### **Vue**
+- **Empresa:**  
+  Creado por **Evan You** y actualmente mantenido por la comunidad.
+- **Licencia:**  
+  Distribuido bajo la **licencia MIT**.
+- **Características:**  
+  Vue es un framework progresivo para construir interfaces de usuario, fácil de integrar en proyectos existentes y conocido por su arquitectura reactiva y modular.  
+  [Documentación oficial de Vue](https://vuejs.org/v2/guide/)
+
+---
+
+Java es uno de los lenguajes más utilizados a nivel mundial en sectores como la banca, telecomunicaciones y comercio electrónico.  
+Durante muchos años, Java fue el lenguaje principal para el desarrollo de aplicaciones Android, lo que contribuyó a su gran difusión en el mundo móvil.
