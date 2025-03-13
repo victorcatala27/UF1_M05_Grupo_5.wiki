@@ -81,7 +81,7 @@ Para desarrollar en C++, existen varios entornos de desarrollo integrados (IDE) 
 
 ## Ecosistema y Herramientas 🛠️
 
-###Acerca de C++
+### Acerca de C++
 
 * Empresa detrás de C++:
 C++ fue creado por Bjarne Stroustrup en los Laboratorios Bell de AT&T a principios de la década de 1980. Por lo tanto, no hay una única "empresa detrás" de C++ en el sentido de una entidad comercial que lo posea o controle exclusivamente.
@@ -89,7 +89,7 @@ C++ fue creado por Bjarne Stroustrup en los Laboratorios Bell de AT&T a principi
 * Licencia de Uso:
 Los compiladores y IDEs que utilizas para trabajar con C++ tienen sus propias licencias, que pueden ser de código abierto (como GPL o la licencia de Clang) o comerciales (como las licencias de Microsoft Visual Studio o C++Builder).
 
-* Características destacables:
+* Características destacables
 
   -  Alto rendimiento y eficiencia: C++ se compila directamente a código máquina, lo que lo hace ideal para aplicaciones que requieren velocidad y eficiencia, como videojuegos, sistemas operativos y software de alto rendimiento.
   -  Control de bajo nivel: C++ permite un control preciso sobre la memoria y otros recursos del sistema. Esto lo hace adecuado para el desarrollo de software de sistemas y aplicaciones embebidas.
