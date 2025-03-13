@@ -75,6 +75,16 @@ Para Automatización
 * Scrapy – Web scraping.
 
 
-Links a documentación oficial:
-https://docs.python.org/3/ ◀️ Site oficial
-https://docs.python.org/3/using/ ◀️ Para instalarlo
+## Empresas e instituciones que usan Python
+Este lenguaje es mantenido por Python Software Foundation (PSF). No obstante, muchas empresas lo usan activamente, tales como:
+1. Google: usado en plataformas como Youtube y Google Search
+2. NASA: para realizar cálculos en simulaciones.
+3. Facebook: utilizado en nivel Backend de Instagram
+4. Netflix: para la automatización de las recomendaciones y la gestión de los servidores
+
+##Licencia de Uso
+Python se distribuye a través de la Python Sotfware Foundation License, y su uso es gratuito tanto en proyectos personales como comerciales. [Detalles de la Licencia](https://docs.python.org/3/license.html)
+
+##Links a documentación oficial:
+- https://docs.python.org/3/ ◀️ Site oficial
+- https://docs.python.org/3/using/ ◀️ Para instalarlo
