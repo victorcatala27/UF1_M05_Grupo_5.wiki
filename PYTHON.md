@@ -6,7 +6,7 @@
 ## Historia del lenguaje Python 🐍 
 ### Orígenes
 - Este lenguaje fue creado en Países Bajos en el año 1991 por Guido Van Rossum, trabajador del Centrum Wiskunde & Informatica (CWI). 
-- Fue creado en un intento de desarrollar un nuevo lenguaje que basado en una combinación a partir de **simplicidad **(que el código fuese fácil a la hora de leer y escribirlo), **flexibilidad **(que contase con soporte para paradigmas de programación múltiples)  y que a su vez fuese **extensible **(permitiendo su integración con otros lenguajes). 
+- Fue creado en un intento de desarrollar un nuevo lenguaje que basado en una combinación a partir de **simplicidad** (que el código fuese fácil a la hora de leer y escribirlo), **flexibilidad** (que contase con soporte para paradigmas de programación múltiples)  y que a su vez fuese **extensible** (permitiendo su integración con otros lenguajes). 
 
 ### Evolución ⌚ 🌱 
 - La primera versión oficial fue lanzada en 1994, y contenía excepciones, módulos y el tipado de datos como listas y diccionarios. Seguidamente, llegaron versiones mejoradas (2 concretamente):
@@ -31,7 +31,7 @@ En cuanto a las aplicaciones y usos, Python puede ser considerado como un lengua
 
 **3. Automatización y Scripting:** es un lenguaje de que permite automatizar tareas repetitivas como el manejo de archivos, la creación de bots, entre otros.
 
-**4. Videojuegos y Multimedia: **si bien destacan en este campo lenguajes como C++ o C#, podemos encontrar videojuegos relevantes que utilizan Python, tales como los Sims 4, o el bélico Battlefield 2.
+**4. Videojuegos y Multimedia:** si bien destacan en este campo lenguajes como C++ o C#, podemos encontrar videojuegos relevantes que utilizan Python, tales como los Sims 4, o el bélico Battlefield 2.
 
 **5. Ciberseguridad:** especialmente relevante en el análisis de malware y la seguridad informática en empresas. Destaca entre dichas empresas y organizaciones el FBI, el cual utiliza el lenguaje para el análisis de metadatos y minería
 ##Tipado de Variables, Paradigma y tipo de ejecución.
