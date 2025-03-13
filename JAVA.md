@@ -1,5 +1,5 @@
 # Java
-**Autores:** Luis del Toro, Victor Català, María del Mar Durbán 
+**Autores:** Luis del Toro, Victor Català Boza, María del Mar Durbán 
 
 ---
 
