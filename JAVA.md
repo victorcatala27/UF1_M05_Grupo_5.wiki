@@ -35,25 +35,15 @@ La época de 2006 a 2010 es de especial interés, pues nos encontramos ante tres
 - El futuro de Java está enfocado en optimizar el rendimiento, compatibilizar sus servicios con la nube y soporte para inteligencia Artificial y Big Data, dos sectores tecnológicos en auge considerados clave en el desarrollo de la informática.  
 
 
-## Paradigma y Tipo de Ejecución 🖥️  
-
-
----
-
-- **Paradigma:**  
-  Java es un lenguaje **orientado a objetos** con un estilo imperativo. A partir de Java 8 se incorporaron elementos de programación funcional (por ejemplo, expresiones lambda y la API Stream).
-  
-- **Tipo de ejecución:**  
-  Java es un lenguaje **compilado** a bytecode, que se ejecuta en la **Máquina Virtual de Java (JVM)**. Esto permite que el mismo programa se ejecute en diferentes plataformas sin modificaciones.
-
----
+## Tipado de las variables, paradigmas y ejecución 🖥️  
 
 ### Tipado de las variables 🎯 
 El tipado de las variables en Java es **estático y fuerte**; debe ser declarado previamente y no puede cambiar. Por ello, cuando definimos una variable del tipo int  numero y le asignamos un valor, este solo puede ser convertido. 
 La conversión se realiza de forma implícita o explícita:
 - _Conversión implícita:_ cuando por ejemplo pasamos el nombre de la variable de un tipo más pequeño a uno más grande (convertir un valor int a double, pues este último permite almacenar valores más grandes). Se puede hacer con tipos compatibles como byte → short → int → long → float → double, pero siempre se debe respetar **la precisión**.
 
--_ Conversión explícita:_ cuando queremos convertir un tipo más grande a un tipo más pequeño. Es importante atender a esta conversión, ya que puede haber pérdida de datos si el tipo más pequeño no puede almacenar el valor completamente. Si por ejemplo contamos con una variable double numero=4.33 y la queremos convertir a int, debemos saber que cuando se lleve a cabo el valor de la variable será 4, pues perdemos información (la parte decimal).
+- _Conversión explícita:_ cuando queremos convertir un tipo más grande a un tipo más pequeño. Es importante atender a esta conversión, ya que puede haber pérdida de datos si el tipo más pequeño no puede almacenar el valor completamente. Si por ejemplo contamos con una variable double numero=4.33 y la queremos convertir a int, debemos saber que cuando se lleve a cabo el valor de la variable será 4, pues perdemos información (la parte decimal).
+
 - _Conversión entre tipos no numéricos:_ en Java se permite la conversión entre otros tipos de datos, lo cual no obstante está sujeto a reglas. Pueden convertirse:
 
 * Variable char a int, pues cada carácter char en Java tiene un valor numérico en la tabla ASCII, que representa los caracteres del diccionario en valores numéricos. Por ejemplo, la letra B equivale al número 66.
@@ -61,6 +51,12 @@ La conversión se realiza de forma implícita o explícita:
 * Variable int a char, con la misma equivalencia que se utiliza en el ejemplo anterior
 
 * Variable String a int: si bien esta conversión no es automática como las anteriores, se puede hacer mediante parsing (integer.parseInt() en el caso de String a int) o (String.valueOf()) en el caso de querer convertir de int a String  
+
+- **Paradigma:**  
+  Java es un lenguaje **orientado a objetos** con un estilo imperativo. A partir de Java 8 se incorporaron elementos de programación funcional (por ejemplo, expresiones lambda y la API Stream).
+  
+- **Tipo de ejecución:**  
+  Java es un lenguaje **compilado** a bytecode, que se ejecuta en la **Máquina Virtual de Java (JVM)**. Esto permite que el mismo programa se ejecute en diferentes plataformas sin modificaciones.
 
 ---
 
