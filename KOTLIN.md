@@ -1,4 +1,4 @@
-## Kotlin
+# Kotlin
 **Autor:** [Luis del Toro Castillo]
 
 ## Historia del Lenguaje Kotlin 📜 🚀
