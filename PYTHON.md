@@ -6,19 +6,21 @@
 ## Historia del lenguaje Python 🐍 
 ### Orígenes
 - Este lenguaje fue creado en Países Bajos en el año 1991 por Guido Van Rossum, trabajador del Centrum Wiskunde & Informatica (CWI). 
-- Fue creado en un intento de desarrollar un nuevo lenguaje que basado en una combinación a partir de **simplicidad** (que el código fuese fácil a la hora de leer y escribirlo), **flexibilidad** (que contase con soporte para paradigmas de programación múltiples)  y que a su vez fuese **extensible** (permitiendo su integración con otros lenguajes). 
+- Fue creado en un intento de desarrollar un nuevo lenguaje que basado en una combinación a partir de **simplicidad** (que el código fuese fácil a la hora de leer y escribirlo), **flexibilidad** (que contase con soporte para paradigmas de programación múltiples)  y que a su vez fuese **extensible** (permitiendo su integración con otros lenguajes) y **eficiente en el desarrollo**, minimizando el código necesario para realizar tareas complejas. 
+- Python nació como una evolución de ABC, otro lenguaje experimental desarrollado en CWI, del cual heredó características tales como la facilidad de uso y el manejo de las excepciones
 
 ### Evolución ⌚ 🌱 
 - La primera versión oficial fue lanzada en 1994, y contenía excepciones, módulos y el tipado de datos como listas y diccionarios. Seguidamente, llegaron versiones mejoradas (2 concretamente):
 
-1. Python 2 (2000): introdujo mejoras como listas por comprensión y mejor gestión de Unicode. 
+1. Python 2 (2000): introdujo mejoras como listas por comprensión y soporte mejorado para Unicode, facilitando el trabajo con distintos idiomas. Esta versión se mantuvo en uso hasta el año 2020, año en el que su soporte fue oficialmente descontinuado.
 
-1. Python 3 (2008-presente): se produjeron cambios en la sintaxis, rediseñándola, y se eliminaron elementos problemáticos de la versión anterior (de compatibilidad sobre todo). A partir de esta versión, **print** es una función.
+1. Python 3 (2008-presente): se produjeron cambios en la sintaxis, rediseñándola, y se eliminaron elementos problemáticos de la versión anterior (de compatibilidad sobre todo). A partir de esta versión, **print** es una función. Además, se optimizó el manejo de memoria y la velocidad de ejecución.
 
 - Actualmente, y pese a que Python 2 fue utilizado durante muchos años, su soporte dio fin en 2020, dando más protagonismo a la tercera versión, la cual es la única en desarrollo activo.
 
 ### Visión de futuro 🔛 
-- Python continua evolucionando con versiones que mejoran su rendimiento y eficiencia. En los últimos años se han priorizado el avance respecto a la optimización de la velocidad, nuevas funciones en la gestión de memoria para, entre otras, dar cabida a la integración de las tecnologías Machine Learning y Inteligencia Artificia, pues es a día de hoy el lenguaje más popular en dichos campos. 
+- Python continua evolucionando con versiones que mejoran su rendimiento y eficiencia. En los últimos años se han priorizado el avance respecto a la optimización de la velocidad, nuevas funciones en la gestión de memoria para, entre otras, dar cabida a la integración de las tecnologías Machine Learning y Inteligencia Artificia, pues es a día de hoy el lenguaje más popular en dichos campos. No obstante, también se han incorporado nuevas medidas de protección contra vulnerabilidades, incidiendo también en la seguridad.
+La versión más reciente es Python 3.11, la cual ha mejorado el rendimiento en hasta un 60% en comparación con las versiones anteriores.
 
 ---
 
