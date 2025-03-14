@@ -34,6 +34,7 @@ La época de 2006 a 2010 es de especial interés, pues nos encontramos ante tres
 ### Visión de futuro 🔜 💭 
 - El futuro de Java está enfocado en optimizar el rendimiento, compatibilizar sus servicios con la nube y soporte para inteligencia Artificial y Big Data, dos sectores tecnológicos en auge considerados clave en el desarrollo de la informática.  
 
+---
 
 ## Tipado de las variables, paradigmas y ejecución 🖥️  
 
