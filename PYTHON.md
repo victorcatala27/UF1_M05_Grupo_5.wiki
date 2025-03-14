@@ -36,6 +36,9 @@ En cuanto a las aplicaciones y usos, Python puede ser considerado como un lengua
 **5. Ciberseguridad:** especialmente relevante en el análisis de malware y la seguridad informática en empresas. Destaca entre dichas empresas y organizaciones el FBI, el cual utiliza el lenguaje para el análisis de metadatos y minería
 ##Tipado de Variables, Paradigma y tipo de ejecución.
 
+---
+
+## Tipado de las variables, paradigmas y ejecución 
 -**Tipado de variables:**
 Respecto al tipado de las variables
 Es dinámico y fuerte, ya que no es necesario declarar el tipo de una variable, pero su tipo no puede cambiar en tiempo de ejecución
