@@ -69,16 +69,16 @@ Como curiosidad, al contrario de lo que pueda parecer a partir de su nombre, Pyt
 
 ## Frameworks 🔧
 Para desarrollo web
-* Django – Framework potente y seguro.
-* Flask – Ligero y flexible.
+* [Django](https://docs.djangoproject.com/es/5.1/)– Framework potente y seguro.
+* [Flask]( https://flask.palletsprojects.com/en/2.0.x/)– Ligero y flexible.
 
 Para Machine Learning y Ciencia de Datos
-* TensorFlow / PyTorch – Redes neuronales e IA.
-* Scikit-learn – Algoritmos de aprendizaje automático.
+* [TensorFlow](https://www.tensorflow.org/learn)/ PyTorch – Redes neuronales e IA.
+* [Scikit-learn](https://scikit-learn.org/stable/user_guide.html) – Algoritmos de aprendizaje automático.
 
 Para Automatización
-* Selenium – Automatización de pruebas en navegadores.
-* Scrapy – Web scraping.
+* [Selenium](https://www.selenium.dev/documentation/) – Automatización de pruebas en navegadores.
+* [Scrapy](https://docs.scrapy.org/) – Web scraping.
 
 
 ## Empresas e instituciones que usan Python 🏛️ 
