@@ -92,6 +92,6 @@ Este lenguaje es mantenido por Python Software Foundation (PSF). No obstante, mu
 Python se distribuye a través de la Python Sotfware Foundation License, y su uso es gratuito tanto en proyectos personales como comerciales. [Detalles de la Licencia](https://docs.python.org/3/license.html)
 
 ## Links a documentación oficial: 📚 
-- https://docs.python.org/3/ ◀️ Site oficial
+- https://docs.python.org/3/ ◀️ Sitio oficial
 - https://docs.python.org/3/using/ ◀️ Para instalarlo
 - https://docs.python.org/3/tutorial/ ◀️Tutorial para aprender a usar Python
