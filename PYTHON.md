@@ -1,4 +1,4 @@
-## Python
+## [ Python](https://www.python.org/)
 **Autor:** Victor Català Boza
 
 ---
@@ -14,7 +14,7 @@
 
 1. Python 2 (2000): introdujo mejoras como listas por comprensión y soporte mejorado para Unicode, facilitando el trabajo con distintos idiomas. Esta versión se mantuvo en uso hasta el año 2020, año en el que su soporte fue oficialmente descontinuado.
 
-1. Python 3 (2008-presente): se produjeron cambios en la sintaxis, rediseñándola, y se eliminaron elementos problemáticos de la versión anterior (de compatibilidad sobre todo). A partir de esta versión, **print** es una función. Además, se optimizó el manejo de memoria y la velocidad de ejecución.
+1. [Python 3](https://docs.python.org/3/whatsnew/) (2008-presente): se produjeron cambios en la sintaxis, rediseñándola, y se eliminaron elementos problemáticos de la versión anterior (de compatibilidad sobre todo). A partir de esta versión, **print** es una función. Además, se optimizó el manejo de memoria y la velocidad de ejecución.
 
 - Actualmente, y pese a que Python 2 fue utilizado durante muchos años, su soporte dio fin en 2020, dando más protagonismo a la tercera versión, la cual es la única en desarrollo activo.
 
@@ -94,3 +94,4 @@ Python se distribuye a través de la Python Sotfware Foundation License, y su us
 ## Links a documentación oficial:
 - https://docs.python.org/3/ ◀️ Site oficial
 - https://docs.python.org/3/using/ ◀️ Para instalarlo
+- https://docs.python.org/3/tutorial/ ◀️Tutorial para aprender a usar Python
