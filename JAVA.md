@@ -53,10 +53,10 @@ La conversión se realiza de forma implícita o explícita:
 
 * Variable String a int: si bien esta conversión no es automática como las anteriores, se puede hacer mediante parsing (integer.parseInt() en el caso de String a int) o (String.valueOf()) en el caso de querer convertir de int a String  
 
-###**Paradigma:**  
+### Paradigma: 
   Java es un lenguaje **orientado a objetos** con un estilo imperativo. A partir de Java 8 se incorporaron elementos de programación funcional (por ejemplo, expresiones lambda y la API Stream).
   
-###**Tipo de ejecución:**  
+### Tipo de ejecución:
   Java es un lenguaje **compilado** a bytecode, que se ejecuta en la **Máquina Virtual de Java (JVM)**. Esto permite que el mismo programa se ejecute en diferentes plataformas sin modificaciones.
 
 ---
