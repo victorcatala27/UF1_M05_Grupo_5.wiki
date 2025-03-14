@@ -41,18 +41,18 @@ En cuanto a las aplicaciones y usos, Python puede ser considerado como un lengua
 ---
 
 ## Tipado de las variables, paradigmas y ejecución 🎯 
-###**Tipado de variables:**
+### Tipado de variables:
 Respecto al tipado de las variables
 Es dinámico y fuerte, ya que no es necesario declarar el tipo de una variable, pero su tipo no puede cambiar en tiempo de ejecución
 
-###**Paradigmas:**
+### Paradigmas:
 Respecto a los paradigmas de programación:
 - Orientado a objetos
 -Programación Funcional
 - Imperativo y Procedural
 
 
-###**Tipo de ejecución**
+### Tipo de ejecución
 - Es imprescindible destacar que Python es un lenguaje **interpretado**, por lo cual el código se ejecuta línea por línea **sin necesidad de ser compilado** previamente. 
 
 ---
