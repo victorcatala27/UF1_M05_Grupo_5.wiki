@@ -57,7 +57,7 @@ Respecto a los paradigmas de programación:
 
 ---
 
-## Curiosidad del lenguaje
+## Curiosidad del lenguaje  🧐 
 Como curiosidad, al contrario de lo que pueda parecer a partir de su nombre, Python no recibe este nombre por la serpiente, sino por un grupo de comedia británico, Monty Python. El creador nombró su lenguaje bajo Python en su honor. 
 
 ---
@@ -67,7 +67,7 @@ Como curiosidad, al contrario de lo que pueda parecer a partir de su nombre, Pyt
 - Visual Studio Code
 - Jupyter Notebook
 
-## Frameworks
+## Frameworks 🔧
 Para desarrollo web
 * Django – Framework potente y seguro.
 * Flask – Ligero y flexible.
@@ -81,7 +81,7 @@ Para Automatización
 * Scrapy – Web scraping.
 
 
-## Empresas e instituciones que usan Python
+## Empresas e instituciones que usan Python 🏛️ 
 Este lenguaje es mantenido por Python Software Foundation (PSF). No obstante, muchas empresas lo usan activamente, tales como:
 1. Google: usado en plataformas como Youtube y Google Search
 2. NASA: para realizar cálculos en simulaciones.
