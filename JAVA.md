@@ -30,7 +30,13 @@ La época de 2006 a 2010 es de especial interés, pues nos encontramos ante tres
 * En primer lugar, Sun Microsystems liberó Java como Open Source en 2006. Esto permitió que la comunidad pudiera participar en su evolución. 
 * En 2009, Sun Microsystems fue comprada por Oracle.
 * En 2010, Java fue adoptado por la norteamericana Google como lenguaje principal de desarrollo para Android.  
+
+### Visión de futuro 🔜 💭 
+- El futuro de Java está enfocado en optimizar el rendimiento, compatibilizar sus servicios con la nube y soporte para inteligencia Artificial y Big Data, dos sectores tecnológicos en auge considerados clave en el desarrollo de la informática.  
+
+
 ## Paradigma y Tipo de Ejecución 🖥️  
+
 
 ---
 
@@ -39,11 +45,6 @@ La época de 2006 a 2010 es de especial interés, pues nos encontramos ante tres
   
 - **Tipo de ejecución:**  
   Java es un lenguaje **compilado** a bytecode, que se ejecuta en la **Máquina Virtual de Java (JVM)**. Esto permite que el mismo programa se ejecute en diferentes plataformas sin modificaciones.
-
----
-
-### Visión de futuro 🔜 💭 
-- El futuro de Java está enfocado en optimizar el rendimiento, compatibilizar sus servicios con la nube y soporte para integligencia Artificial y Big Data, dos sectores tecnológicos en auge considerados clave en el desarrollo de la informática.  
 
 ---
 
